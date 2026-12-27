@@ -141,6 +141,7 @@ DOMAIN-SUFFIX,xfastest.com
 DOMAIN-SUFFIX,extremetech.com
 DOMAIN-SUFFIX,iplark.com
 DOMAIN-SUFFIX,phantom.com
+DOMAIN-SUFFIX,phantom.app
 DOMAIN-SUFFIX,fairydevil.com
 
 IP-CIDR,8.8.8.8/32,no-resolve
