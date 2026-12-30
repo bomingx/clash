@@ -143,6 +143,7 @@ DOMAIN-SUFFIX,iplark.com
 DOMAIN-SUFFIX,phantom.com
 DOMAIN-SUFFIX,phantom.app
 DOMAIN-SUFFIX,fairydevil.com
+DOMAIN-SUFFIX,nnb.ltd
 
 IP-CIDR,8.8.8.8/32,no-resolve
 IP-CIDR,8.8.4.4/32,no-resolve
